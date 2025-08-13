@@ -1,0 +1,8 @@
+Model Information:
+* title:	Portal cube
+* source:	https://sketchfab.com/3d-models/portal-cube-993c9839913c4e63810c2427c89cc321
+* author:	Tomas Dvorak (https://sketchfab.com/Tomas_Dvorak)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

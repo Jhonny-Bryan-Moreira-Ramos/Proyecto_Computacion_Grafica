@@ -1,0 +1,11 @@
+Model Information:
+* title:	ISART's RPG 2019 Project : NPC Hooke
+* source:	https://sketchfab.com/3d-models/isarts-rpg-2019-project-npc-hooke-2579827b2f7546b0bfa0206485061ea9
+* author:	Calvin Dong (https://sketchfab.com/CalvinDong)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "ISART's RPG 2019 Project : NPC Hooke" (https://sketchfab.com/3d-models/isarts-rpg-2019-project-npc-hooke-2579827b2f7546b0bfa0206485061ea9) by Calvin Dong (https://sketchfab.com/CalvinDong) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
